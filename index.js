@@ -2,13 +2,69 @@ const models = [
   {
     name: "GPT-4.1",
     provider: "OpenAI",
-    context: "128K",
-    inputPerM: 10.0,
-    inputCachedPerM: 5.0,
-    outputPerM: 30.0,
+    context: "1M",
+    inputPerM: 2.0,
+    inputCachedPerM: 0.5,
+    outputPerM: 8.0,
   },
   {
-    name: "Claude Opus 4",
+    name: "GPT-o3",
+    provider: "OpenAI",
+    context: "200K",
+    inputPerM: 2.0,
+    inputCachedPerM: 0.5,
+    outputPerM: 8.0,
+  },
+  {
+    name: "GPT-o3-deep-research",
+    provider: "OpenAI",
+    context: "128K",
+    inputPerM: 10.0,
+    inputCachedPerM: 2.5,
+    outputPerM: 40.0,
+  },
+  {
+    name: "GPT-5",
+    provider: "OpenAI",
+    context: "400K",
+    inputPerM: 1.25,
+    inputCachedPerM: 0.125,
+    outputPerM: 10.0,
+  },
+  {
+    name: "GPT-5-mini",
+    provider: "OpenAI",
+    context: "400K",
+    inputPerM: 0.25,
+    inputCachedPerM: 0.025,
+    outputPerM: 2.0,
+  },
+  {
+    name: "GPT-5-nano",
+    provider: "OpenAI",
+    context: "400K",
+    inputPerM: 0.05,
+    inputCachedPerM: 0.005,
+    outputPerM: 0.40,
+  },
+  {
+    name: "GPT-o3",
+    provider: "OpenAI",
+    context: "200K",
+    inputPerM: 2.0,
+    inputCachedPerM: 0.50,
+    outputPerM: 8.0,
+  },
+  {
+    name: "GPT-o4-mini-high",
+    provider: "OpenAI",
+    context: "100K",
+    inputPerM: 1.10,
+    inputCachedPerM: 0.275,
+    outputPerM: 4.40,
+  },
+  {
+    name: "Claude Opus 4.1",
     provider: "Anthropic",
     context: "200K",
     inputPerM: 15.0,
@@ -38,9 +94,9 @@ function renderTable() {
           <td>$${model.inputPerM.toFixed(2)}</td>
           <td>$${model.inputCachedPerM.toFixed(2)}</td>
           <td>$${model.outputPerM.toFixed(2)}</td>
-          <td class="input-price" data-idx="${idx}">$0.00</td>
-          <td class="input-cached-price" data-idx="${idx}">$0.00</td>
-          <td class="output-price" data-idx="${idx}">$0.00</td>
+          <td class="input-price-cell input-price" data-idx="${idx}">$0.00</td>
+          <td class="input-cached-price-cell input-cached-price" data-idx="${idx}">$0.00</td>
+          <td class="output-price-cell output-price" data-idx="${idx}">$0.00</td>
         `;
     tbody.appendChild(tr);
   });

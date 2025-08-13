@@ -28,3 +28,26 @@ td {
 th {
   background: #f4f4f4;
 }
+
+.input-price-header {
+  background: #263238;
+  color: #fff;
+}
+.input-cached-price-header {
+  background: #37474f;
+  color: #fff;
+}
+.output-price-header {
+  background: #1a2327;
+  color: #fff;
+}
+
+.input-price-cell {
+  background: #e3eaf0;
+}
+.input-cached-price-cell {
+  background: #f0f4f8;
+}
+.output-price-cell {
+  background: #dbe3ea;
+}
